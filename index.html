@@ -25,29 +25,44 @@
                 </div>
             </div>
             <div class="middle">
-                <form action="">
-                    <legend>Let's Do This!</legend>
+                <div class="form-div">
+                    <form  id="form">
                     
-                    <div class="form-left">
-                        <label for="fname">FIRST NAME</label>
-                        <input type="text" name="first-name" id="fname">
-                        <label for="email">EMAIL</label>
-                        <input type="email" name="email" id="email">
-                        <label for="pass">PASSWORD</label>
-                        <input type="password" name="password" id="pass">
-                    </div>
-
-                    <div class="form-right">
-                        <label for="lname">LAST NAME</label>
-                        <input type="text" name="last-name" id="lname">
-                        <label for="phone">PHONE NUMBER</label>
-                        <input type="tel" name="phone" id="phone">
-                        <label for="cpass">CONFIRM PASSWORD</label>
-                        <input type="password" name="cpassword" id="cpass">
-                    </div>
-                </form>
+                    
+                        <ul>
+                                <li>
+                                    <legend>Let's Do This!</legend>
+                                    <label for="fname">FIRST NAME</label>
+                                    <input type="text" name="first-name" id="fname" required>
+                                </li>
+                                <li>
+                                    <label for="lname">LAST NAME</label>
+                                    <input type="text" name="last-name" id="lname" required>
+                                </li>
+                                <li>
+                                    <label for="phone">PHONE NUMBER</label>
+                                    <input type="tel" name="phone" id="phone" required>
+                                </li>
+                                <li>
+                                    <label for="email">EMAIL</label>
+                                    <input type="email" name="email" id="email" required>
+                                </li>
+                                <li>
+                                    <label for="pass">PASSWORD</label>
+                                    <input type="password" name="password" id="pass" required>
+                                </li>
+                                <li>
+                                    <label for="cpass">CONFIRM PASSWORD</label>
+                                    <input type="password" name="cpassword" id="cpass" required>
+                                </li>
+                        </ul>
+                    </form>
+                </div>
             </div>
-            <div class="bottom"></div>
+            <div class="bottom">
+                <button type="submit" form="form">Create Account</button>
+                <p class="bottom-text">Already have an account? Log in</p>
+            </div>
         </section>
     </div>
 </body>

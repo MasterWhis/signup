@@ -2,12 +2,13 @@
     font-family: 'viking';
     src: url(viking-like/Norse.woff2);
 }
+
 :root {
-    --bg-color: #e2dbc5
+    --bg-color: #E7E7E7;
+    --input-shadow: #E4E9F0
 }
 
 *{
-    border: 1px solid black;
     box-sizing: border-box;
     padding: 0;
     margin: 0;
@@ -17,7 +18,7 @@ body,
 .section,
 .section-wrapper,
 form,
-.title  {
+.title {
     display: flex;
 }
 body{
@@ -50,7 +51,7 @@ img {
 }
 .title{
     margin-top: 150px;
-    background-color: rgb(0 0 0 / 40%);
+    background-color: rgb(0 0 0 / 50%);
     width: 100%;
     height: fit-content;
     justify-content: center;
@@ -65,9 +66,72 @@ img {
 
 }
 .top-text{
-     padding: 50px 90px 0px 50px;
-     font-size: 24px;
+    margin-top: 150px;
+    margin-left: 30px;
+    font-size: 2vh;
+    padding-bottom: 20px;
 }
 .main-t {
-    margin-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+ul {
+    width: 100%;
+}
+ul li {
+    width: 49%;
+    display: inline-block;
+}
+
+ul li > * {
+    width: 91%;
+}
+li {
+    margin-bottom: 20px;
+}
+legend{
+    font-size: 30px;
+    font-family: sans-serif;
+    margin-bottom: 30px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+label{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+input{
+    border-radius: 4px;
+    height: 35px;
+    border: 2px solid var(--bg-color);
+    box-shadow: 2px 2px 2px var(--input-shadow);
+}
+form{
+    padding-right: 300px;
+    padding-left: 30px;
+
+}
+.bottom {
+    background-color: var(--bg-color);
+    height: 100%;
+}
+button {
+    background-color: #043557;
+    color: #E5E7EB;
+    padding:20px 50px;
+    margin-left: 30px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.bottom-text{
+    margin-left: 30px;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+#pass,
+#cpass {
+    border:1px solid red;
 }
